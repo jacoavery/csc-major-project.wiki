@@ -2,10 +2,9 @@
 My project proposal is a web based application which web-based will allow users to create a login and input where they see themselves as a rower (novice, second year, third year, etc) due to what user inputs will provide them with videos and explanations on how they can improve their ability on the erg. I will also work alongside people who have had thirty-plus years of experience in erging and rowing. With advice on how to prepare for races and erg tests like 2k, 4k and hour-long ergs. Whilst also allowing multiple rowers and coaches to create group chats where they can schedule upcoming training sessions and major tests. My goal for this app is to provide an easier, simpler way to schedule training with the use of a calendar instead of going week by week.
 
 
-#Problem Statement:
+## Problem Statement:
 The problem that I aim to address and solve is creating a much more convenient way of scheduling training and helping /teaching those who want to learn how to erg in depth but do not know how to start. See here for research on injuries from off-water training and biomechanics produced by Timothy M. Hosea University Orthopaedic Associates, LLC, University of Medicine and Dentistry of New Jersey–Robert Wood Johnson Medical School, New Brunswick, New Jersey & Jo A. Hannafin Hospital for Special Surgery, Weill Medical College of Cornell University, New York, New York, [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC345926)
 
 
-Proposed Solution:
-
+### Proposed Solution:
 To solve this problem of preventing injuries, scheduling issues and teaching newcomers / novices. Preventing Injuries; how to prevent injuries, what might cause them, stretches which can help prevent issues, how to warm up properly on and off water, how to warm down what lactic acid is, how it works. Scheduling Issues; using a calendar to set up training for the seasons and having a group chat where people can post ergs to coaches and compare times and split with friends. Teaching newcomers / Novices; how to use an erg properly, how to use without injury benefits for health and fitness, and how to improve over a period of time.# 
