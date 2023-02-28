@@ -15,7 +15,7 @@ The proposed solution is a web-based application that allows users to create a l
 
 
 ### Appendices:
-https://www.researchgate.net/publication/7768344_Rowing_Injuries
+https://www.researchgate.net/publication/7768344_Rowing_Injuries   
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564707/
 https://www.worldhealth.net/news/benefits-rowing-according-science/
 https://www.youtube.com/c/AramTraining?app=desktop
