@@ -1,12 +1,9 @@
 # Week 2 Term 1; Ending 18/02
 ## Feb 15th:
-First client meeting with Mike O'Brian. This meeting involved asking what the problem is how can we can work together to improve the efficiency. This means that I can understand and learn the requirements of what the project would be 
+First client meeting with Mike O'Brian. This meeting involved asking what the problem is and how can we can work together to improve the efficiency of training and productivity. This means that I can understand and learn the requirements of this project. 
 
 ## Feb 17th
-Today I had a client meeting with Mrs Gamil. The purpose of this meeting was to further my knowledge on features of the project. This included showing Mrs Gamil the digital mockups that I drafted. The feedback for these designs was positive as it was a simple design meaning that teachers would be able to understand what parts of the website to use and where they were. I was also shown a library book rental UI for librarians to get a better understanding of what the project required. The overview of this client meeting can be viewed from the following google docs file;
+Today I had a client meeting with Mike O'Brien. The purpose of this meeting was to further my knowledge of the features the project will include. These features include multiple videos and paragraphs of how to practice the technique on and off water Examples would be on the erg [here](https://www.youtube.com/watch?v=GBROWhvaYXU). The feedback for these features is greatly appreciated with Mike providing better videos by world champ Eric Murray. 
 
-## Feb 21st
-I have started development on the initial prototype of my website. This included research into website hosting services, as well as what coding interfaces I can use. I also did research into what features I would need, and researched the design of the current Sacred Heart College Website. Another aid for research was mentioned by Mrs Gamil in our previous client meeting, where she showed me Libraika as an example of product registers with different features required features for the project.
-
-## Feb 27th
-Today the main scope of my initial code development started. This included; -Developing the main html page -Researching the design of the Sacred Heart College Website -Developing the file structure
+## Mar 7th
+Today I focused on finishing my Github wiki pages which include my Home Page which contains the Road Map, My Project Proposal, and summarising my Project Proposal for the README.md document. I will also continue my Research on how to avoid injuries and conduct an interview with world class coxswain Andrew Bird who won Olympic Bronze in the Summer of 1988 in Seoul, Korea. 
