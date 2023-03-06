@@ -1,1 +1,1 @@
-[Project Propsal](https://github.com/jacoavery/csc-major-project/wiki/Project-Proposal)
+[Project Propsal](https://github.com/jacoavery/csc-major-project/wiki/Project-Proposal) [Research](https://github.com/jacoavery/csc-major-project/wiki/Research)
