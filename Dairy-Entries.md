@@ -7,3 +7,5 @@ Today I had a client meeting with Mike O'Brien. The purpose of this meeting was 
 
 ## Mar 7th
 Today I focused on finishing my Github wiki pages which include my Home Page which contains the Road Map, My Project Proposal, and summarising my Project Proposal for the README.md document. I will also continue my Research on how to avoid injuries and conduct an interview with world class coxswain Andrew Bird who won Olympic Bronze in the Summer of 1988 in Seoul, Korea. 
+
+## Mar 14th
