@@ -1,4 +1,4 @@
-# Week 2 Term 1; Ending 18/02
+# Week 2 Term 1; Ending 06/04/2023
 ## Feb 15th:
 First client meeting with Mike O'Brian. This meeting involved asking what the problem is and how can we can work together to improve the efficiency of training and productivity. This means that I can understand and learn the requirements of this project. 
 
