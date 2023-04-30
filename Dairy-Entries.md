@@ -13,3 +13,6 @@ Today I started my [methodologies](https://drive.google.com/drive/folders/1ThSRv
 
 ## Mar 23rd
 Today I focused on finishing my [methodologies](https://drive.google.com/drive/folders/1ThSRvsVE6A8vNqxNuyQplaiT8kNA7--z) page which involves multiple ideas for how my website will look and function. Today I finished off the final details for tasks three, and four and started tasks five, six, and seven. I will spend another hour on this minimum for handing it in on Google Classroom before starting to design my whole website and what it will relatively look like using rough drawings to simulate how my website will look and function. If I have time I will begin to start coding my website.
+
+## Apr 1st
+After having school holidays and partially forgetting about this project, I began researching what framework I will use i.e. Bottle, Flask, Django with each having there own pros and cons. I am most familiar with Bottle as I have used it in previous projects.
