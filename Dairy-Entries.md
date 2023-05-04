@@ -1,21 +1,20 @@
-# Week 2 Term 1; Ending 06/04/2023
 ## Feb 15th:
 First client meeting with Mike O'Brian. This meeting involved asking what the problem is and how can we can work together to improve the efficiency of training and productivity. This means that I can understand and learn the requirements of this project. 
 
-## Feb 17th
+## Feb 17th:
 Today I had a client meeting with Mike O'Brien. The purpose of this meeting was to further my knowledge of the features the project will include. These features include multiple videos and paragraphs of how to practice the technique on and off water Examples would be on the erg [here](https://www.youtube.com/watch?v=GBROWhvaYXU). The feedback for these features is greatly appreciated with Mike providing better videos by world champ Eric Murray. 
 
-## Mar 7th
+## Mar 7th:
 Today I focused on finishing my Github wiki pages which include my Home Page which contains the Road Map, My Project Proposal, and summarizing my Project Proposal for the README.md document. I will also continue my Research on how to avoid injuries and conduct an interview with world-class coxswain Andrew Bird who won Olympic Bronze in the Summer of 1988 in Seoul, Korea. 
 
-## Mar 17th
+## Mar 17th:
 Today I started my [methodologies](https://drive.google.com/drive/folders/1ThSRvsVE6A8vNqxNuyQplaiT8kNA7--z) page which involves multiple tasks which help me create and brainstorm ideas for how my website will look and function. Today I managed to fully complete tasks one, two, and three to what I believe is up to standard having started task four I now have a vague idea of how my website is going to look and function based on the [Concept 2](https://www.concept2.com/) website coming up with new color palettes. Of course, it will not be a straight copy, but I do like how easy it is to navigate the use of their drop-down and side menu.
 
-## Mar 23rd
+## Mar 23rd:
 Today I focused on finishing my [methodologies](https://drive.google.com/drive/folders/1ThSRvsVE6A8vNqxNuyQplaiT8kNA7--z) page which involves multiple ideas for how my website will look and function. Today I finished off the final details for tasks three, and four and started tasks five, six, and seven. I will spend another hour on this minimum for handing it in on Google Classroom before starting to design my whole website and what it will relatively look like using rough drawings to simulate how my website will look and function. If I have time I will begin to start coding my website.
 
-## Apr 1st
+## Apr 1st:
 After having school holidays and partially forgetting about this project, I began researching what framework I will use i.e. Bottle, Flask, Django with each having there own pros and cons. I am most familiar with Bottle as I have used it in previous projects.
 
-##Apr 5th 
+## Apr 5th:
 Following in on April 1st and have actually decided to use Flask, this is because Flask is said to be more efficient, and just as easy to use as bottle. Over the last four days, I have begun coding my website starting off with the functionality of the website instead of what it should look like, learning from previous projects where this had a huge effect on my end grade, I have to also note to start using my projects tab more which is where my roadmap, kanban, and board is kept which is a todo list on what needs doing, etc. Today's focus will be on updating commits and getting my boards up to date.
