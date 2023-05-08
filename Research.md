@@ -12,3 +12,14 @@ However, one of the drawbacks of using Bottle is its limited features compared t
 
 ## Django
 Django is a powerful web framework for building web applications quickly and efficiently. One of its main advantages is its ability to handle complex web applications with ease. Django provides a range of features such as URL routing, template rendering, database integration, and authentication, which make it easy for developers to build robust web applications. Another benefit of Django is its strong community support, which provides numerous resources for developers to learn, share, and collaborate on their projects. However, one potential drawback of Django is its steep learning curve. The framework has a lot of functionality and can be overwhelming for beginners. Additionally, Django's strict conventions can limit creativity and flexibility for more experienced developers who want to experiment with different approaches. Another disadvantage is that Django may not be the best choice for small-scale projects, as its features and complexity may be overkill for simple applications.
+
+## Group-chat and Calendars
+These steps on what the structure will look like.
+1) Create a group creation and invitation system
+2) Implement a group chat
+3) Create an event organization system
+
+The research will be needed to understand how each of these steps can be achieved and what can be used to increase efficiency and front-end user ability 
+
+## Create a group creation and invitation system
+...
