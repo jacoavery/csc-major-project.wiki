@@ -18,3 +18,6 @@ After having school holidays and partially forgetting about this project, I bega
 
 ## Apr 5th:
 Following in on April 1st and have actually decided to use Flask, this is because Flask is said to be more efficient, and just as easy to use as bottle. Over the last four days, I have begun coding my website starting off with the functionality of the website instead of what it should look like, learning from previous projects where this had a huge effect on my end grade, I have to also note to start using my projects tab more which is where my roadmap, kanban, and board is kept which is a todo list on what needs doing, etc. Today's focus will be on updating commits and getting my boards up to date.
+
+## Apr 9th:
+After creating a basic website that informs a user about the basics of rowing, I am now going to implement a group creation, and group email invitations, as well as group chat and event organization using Python, HTML, CSS, and a database browser, you would need to create a web application with a backend in Python and a frontend using HTML, CSS, and JavaScript.
