@@ -22,42 +22,35 @@ These steps on what the structure will look like.
 The research will be needed to understand how each of these steps can be achieved and what can be used to increase efficiency and front-end user ability 
 
 ## Create a group creation and invitation system
-Flask Application Setup:
-
+**_Flask Application Setup:_**
 Import the necessary Flask modules and extensions.
 Set up the Flask app object.
 Define routes for various pages and actions.
 
-HTML/CSS Templates:
-
+**_HTML/CSS Templates:_**
 Create HTML templates for different pages (e.g., homepage, group creation page, invitation page).
 Add CSS styles to the templates using CSS or CSS frameworks like Bootstrap.
 
-Flask Routes and Templates:
-
+**_Flask Routes and Templates:_**
 Define Flask routes for each page and action.
 Render the appropriate templates for each route.
 Pass data from the server to the templates using Flask's template engine.
 
-Database Integration:
-
+**_Database Integration:_**
 Use Flask-SQLAlchemy or other database libraries to connect Flask with DB Browser.
 Define database models for User, Group, Invitation, etc.
 Implement necessary CRUD operations (create, read, update, delete) for the models.
 
-Flask Forms:
-
+**_Flask Forms:_**
 Create Flask forms using Flask-WTF or other form libraries to handle user input.
 Set up form validation and data handling for user registration, group creation, invitation sending, etc.
 
-Business Logic and Processing:
-
+**_Business Logic and Processing:_**
 Implement the necessary logic for group creation and invitation sending.
 Handle form submissions and process the data accordingly.
 Perform database operations to store user details, group information, and invitation data.
 
-Testing and Deployment:
-
+**_Testing and Deployment:_**
 Test the system thoroughly, including edge cases and error handling.
 Prepare the project for deployment on a web server.
 Choose a hosting provider, set up the server environment, and deploy your Flask application.
