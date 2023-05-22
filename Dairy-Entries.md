@@ -25,4 +25,6 @@ After creating a basic website that informs a user about the basics of rowing, I
 ## Apr 16th: 
 Creating groups where users can individually add multiple people has proven harder than nessacarly thought this is also the heavy-duty side of my project after opting out of the scholarship I have decided to try and attempt to create the scholarship aspect, in my case the scholarship feature was to be able to create groups where the admin can add and remove people from the group rename the group and message the group chat the other aspect was to create a calendar where you could add training sessions so multiple people could view and they could organize around events they have going on, basically transforming the idea of TeamReach and converting it into a more easily accessible and customizable to users. Today I am going to focus on researching and understanding more fluently how this can work using websites like Google Scholar and Chat Gpt to understand how others have done it and how I can improve the functionality and performance of each of them.
 
-## Apr 22:
+## Apr 23:
+Today is going to be a day of productivity, today I am going to get through having a separate calender for each individual that sign-ups having db-browser create a new data base for each person who sign-ups   
+
