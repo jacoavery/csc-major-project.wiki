@@ -54,3 +54,9 @@ Perform database operations to store user details, group information, and invita
 Test the system thoroughly, including edge cases and error handling.
 Prepare the project for deployment on a web server.
 Choose a hosting provider, set up the server environment, and deploy your Flask application.
+
+## SocketIO
+SocketIO enables real-time, event-driven communication between the server and the clients. It establishes a persistent connection between the server and the clients, allowing instant data transfer without the need for frequent HTTP requests. It also supports both server-to-client and client-to-server communication. This means that not only can the server push data to the clients instantly, but the clients can also send data to the server in real-time, enabling interactive and collaborative applications. Cross-browser and cross-platform compatibility provides seamless compatibility across different browsers and platforms. It automatically handles the differences in WebSocket implementations and fallback mechanisms, ensuring that your application works reliably across a wide range of devices and environments. Overall, SocketIO simplifies the implementation of real-time features in web applications by abstracting away the complexities of low-level WebSocket communication and providing a high-level API for bidirectional, event-based communication. It enables the development of interactive and responsive applications such as chat rooms, collaborative tools, real-time dashboards, and multiplayer games. Good use of SocketIO in the way I am looking to use it https://github.com/nickylogan/Huddlr
+
+
+
